@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AAC - Hindi Voice Communication App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🗣️ AAC - Hindi Voice App</h1>
+            <p>Press symbols to hear Hindi voice | Customize your sentences</p>
+        </header>
+
+        <!-- Display Area for Sentence -->
+        <div class="sentence-display">
+            <div class="current-sentence" id="currentSentence">Ready to speak...</div>
+            <button class="btn-speak" id="speakBtn" onclick="speakSentence()">🔊 Speak</button>
+            <button class="btn-clear" id="clearBtn" onclick="clearSentence()">🗑️ Clear</button>
+        </div>
+
+        <!-- Symbol Grid -->
+        <div class="grid-container">
+            <h2>Select Symbols</h2>
+            <div class="symbol-grid" id="symbolGrid"></div>
+        </div>
+
+        <!-- Customize Section -->
+        <div class="customize-section">
+            <h2>📝 Customize Symbols</h2>
+            <div class="customize-form">
+                <input type="text" id="symbolName" placeholder="Enter symbol text (e.g., Hello, Yes, No)" maxlength="50">
+                <input type="text" id="symbolEmoji" placeholder="Enter emoji (e.g., 👋, ✅, ❌)" maxlength="10">
+                <button class="btn-add" onclick="addSymbol()">➕ Add Symbol</button>
+            </div>
+            <div class="saved-symbols" id="savedSymbols">
+                <h3>Your Saved Symbols</h3>
+                <div id="symbolsList"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
